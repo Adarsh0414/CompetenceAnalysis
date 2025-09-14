@@ -1,0 +1,17 @@
+Analyze the following Python code and generate conceptual questions to assess the student's understanding without revealing direct answers.
+
+**Code:**
+
+```Python
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+```
+
+Questions:
+- What is the purpose of this function?
+- How does the recursion work in this code?
+- What would happen if the input is zero?
+- Can you explain the base case and recursive case in this function?
