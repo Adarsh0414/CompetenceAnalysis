@@ -4,7 +4,7 @@
 
 In this task, I explored open source AI models, focusing on GPT-J, to assess student competence in Python programming within the context of the open source [workshop_booking](https://github.com/FOSSEE/workshop_booking) project. GPT-J was selected for its open availability, strong language and code understanding, and active community support.
 
-The evaluation involved applying GPT-J to sample student Python submissions to generate prompts assessing conceptual knowledge, identify misconceptions, and encourage deeper reflection without giving away direct solutions. Effectiveness was measured through expert review and semantic similarity analysis.
+The evaluation involved applying GPT-J to sample student Python submissions to generate prompts assessing conceptual knowledge, identifying misconceptions, and encourage deeper reflection without giving away direct solutions. Effectiveness was measured through expert review and semantic similarity analysis.
 
 ## Reasoning (Required)
 
